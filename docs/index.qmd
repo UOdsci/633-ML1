@@ -1,0 +1,128 @@
+---
+title: "DSCI 633: Machine Learning I"
+---
+
+# Deep Learning I
+
+This course develops practical deep learning skills alongside the foundations needed to interpret results. We will implement and investigate models, design controlled comparisons, and defend empirical conclusions with evidence. The course moves from optimization and model performance through transformer and other neural network/deep learning models, then turns to topics including generalization, pretrained-model adaptation, fairness, and explainability. A final project gives students time to apply these ideas to a real-world dataset.
+
+# Learning goals
+
+By the end of the course, successful students should be able to:
+
+1. Implement and debug selected components of deep learning training pipelines and model architectures.
+2. Design comparisons with appropriate baselines, data splits, controls, and compute budgets.
+3. Interpret training and validation results, uncertainty, failed runs, and limitations without overstating a finding.
+4. Evaluate model behavior across performance, runtime, robustness, and relevant groups or conditions.
+5. Communicate a reproducible empirical study, including its data and model limitations.
+
+# How the course works
+
+Class time combines short explanations with guided coding exercises and investigations. Starter code and, where needed, results from longer runs will help us focus on implementation choices and experimental reasoning. Weekly homework in **Weeks 1–6** focuses on practical skills and conceptual knowledge. Some of these homeworks will take the form of short **evidence memos** that ask students to make a supported claim, show the relevant results, and acknowledge uncertainty or inconclusive outcomes. Weeks 7–10 are primarily "studio time" for the class project, research workshop, and presentations.
+
+Readings are selected sections rather than entire books unless stated otherwise. **No book purchase is necessary**. Our main references are [*Understanding Deep Learning* (Prince)](https://github.com/udlbook/udlbook/releases/download/v5.0.3/UnderstandingDeepLearning_02_09_26_C.pdf) and [*Dive into Deep Learning* (D2L)](https://d2l.ai/).
+
+## Final project
+
+The project is an empirical study using a real dataset. Students will pose a focused question, establish a baseline, implement and evaluate a meaningful comparison, and test where a conclusion holds (and where it doesn't). Your study should make its data split, model-selection procedure, compute or tuning budget, and uncertainty clear. Teams will also examine data provenance, relevant subgroup or failure patterns, and limitations. The final submission includes a presentation, report, runnable code, environment and run instructions, results, and a concise data and model limitations statement.
+
+# Week-by-week plan
+
+This is a draft schedule. Topics, readings, and milestones may change as the course develops.
+
+| Topics | Readings | Activity |
+| --- | --- | --- |
+| **Week 1: Optimization and performance** | D2L [9.5 Adam and AdamW](https://d2l.ai/chapter_optimization/adam.html), [9.7 Schedules](https://d2l.ai/chapter_optimization/lr-scheduler.html); Prince Ch. 6, 8 | Compare optimizers and investigate double descent. |
+| **Week 2: Residual networks and training recipes** | D2L [7.4 Residual Networks](https://d2l.ai/chapter_convolutional-modern/resnet.html), [7.6 Training Recipes](https://d2l.ai/chapter_convolutional-modern/training-recipes.html); Prince Ch. 11 | Build a residual block and test one training ingredient. |
+| **Week 3: Vision and language transformers** | D2L [11.1 Transformer Block](https://d2l.ai/chapter_transformers/transformer-block.html), [11.5 Vision Transformer](https://d2l.ai/chapter_transformers/vision-transformer.html); Prince Ch. 12; Raschka Ch. 3–5 | Build transformer components and a tiny GPT-style decoder. |
+| **Week 4: Graph neural networks** | Prince Ch. 13 | Test graph aggregation and compare a GNN with a simple baseline. |
+| **Week 5: Variational autoencoders** | Prince Ch. 17, with Ch. 14 background | Build a VAE and investigate its latent representation. |
+| **Week 6: Generalization and model adaptation** | Prince Ch. 20; Raschka Ch. 6 | Test generalization and adapt a pretrained GPT model. |
+| **Week 7: Fairness and explainability** | Prince Ch. 21 | Compare group outcomes and audit the final project. |
+| **Week 8: Project design and reproducibility** | Project-specific readings; optional D2L [13.4 Memory and Precision](https://d2l.ai/chapter_computational-performance/memory-precision.html), [13.8 Optimizing a Transformer](https://d2l.ai/chapter_computational-performance/fast-transformer.html) | Reproduce a baseline and refine the experiment plan. |
+| **Week 9: Project robustness and research workshop** | Project-specific readings | Run a stress test and workshop a results figure. |
+| **Week 10: Project presentations and synthesis** | Project-specific readings | Present findings and discuss lessons across model families. |
+
+::: {.content-hidden when-format="html"}
+<!--
+### Week 1 — Optimization and performance
+
+**Readings:** D2L [Adam and AdamW](https://d2l.ai/chapter_optimization/adam.html) and selected [learning-rate schedules](https://d2l.ai/chapter_optimization/lr-scheduler.html); Prince Chapter 6 as background and selected Chapter 8; Prince notebooks 8.1 (MNIST-1D performance) and 8.3 (double descent).
+
+**Investigation:** Complete parts of a training loop and compare momentum SGD, Adam, and AdamW for a small image classifier under a declared tuning budget. Then inspect a capacity sweep, reproduce selected results, and test how training duration, label noise, or regularization affects the curve. Use validation data for model choices.
+
+**Evidence:** Report validation performance, runtime, and instability, followed by one supported claim about the performance curve. State clearly if a result could not be reproduced. **Homework and evidence memo 1.**
+
+### Week 2 — Residual networks and training recipes
+
+**Readings:** D2L [Residual Networks](https://d2l.ai/chapter_convolutional-modern/resnet.html) and selected [Modern Training Recipes](https://d2l.ai/chapter_convolutional-modern/training-recipes.html); selected Prince Chapter 11. Optional: fast.ai F18.
+
+**Investigation:** Implement a residual block and compare plain and residual networks at two depths using the same protocol. Starting from a shared ResNet baseline, test one training ingredient such as Mixup, label smoothing, a learning-rate schedule, or weight averaging. Pool results across groups where useful.
+
+**Evidence:** Use training and validation curves to distinguish optimization difficulty from overfitting. Estimate whether any recipe improvement exceeds run-to-run variation. **Homework and evidence memo 2.**
+
+### Week 3 — Vision transformers and a GPT-style decoder
+
+**Readings:** Selected D2L [Transformer Block](https://d2l.ai/chapter_transformers/transformer-block.html) and [Vision Transformer](https://d2l.ai/chapter_transformers/vision-transformer.html); Prince Chapter 12 figures; selected Raschka Chapters 4–5, with Chapter 3 as an attention implementation reference.
+
+**Investigation:** Complete patch embedding and selected transformer components in a scaffold, then compare a positional-information or patch-size setting in a small vision experiment. Build a tiny causal decoder from supplied model and data code; test a context-length or decoding setting. Split complete documents before making overlapping token windows.
+
+**Evidence:** Report validation performance, parameter count, and runtime for the vision comparison. For the decoder, separate held-out predictive performance from the quality of generated examples, and treat decoding as a generation setting. **Homework, evidence memo 3, and capstone project idea.**
+
+### Week 4 — Graph representations and learning on real graphs
+
+**Readings:** Selected Prince Chapter 13, including graph encoding, graph classification, and selected neighborhood sampling or graph attention.
+
+**Investigation:** Implement graph aggregation or pooling and check permutation equivariance or invariance numerically. Train a small graph neural network on MUTAG and compare it with a simple graph-feature baseline that includes graph size or node counts. Use repeated prespecified splits or a justified cross-validation design.
+
+**Evidence:** Document correctness checks, a node-ordering failure case, and sensitivity to the data split. Avoid broad conclusions from one small-dataset score. **Homework, evidence memo 4, and confirmation of capstone dataset access and feasibility.**
+
+### Week 5 — Variational autoencoders and latent representations
+
+**Readings:** Selected Prince Chapter 17 with a brief Chapter 14 bridge; selected executable portions of the reparameterization notebook. Optional: fast.ai F15 for ordinary-autoencoder background.
+
+**Investigation:** Complete the encoder, decoder, and sampling step of a Fashion-MNIST variational autoencoder. Log reconstruction and KL loss separately. Compare reconstructions with samples from the prior, then vary latent dimension or KL weight while holding other settings fixed.
+
+**Evidence:** Report reconstruction, KL, and sample behavior separately, using fixed examples and sampling seeds for visual comparisons. Explain the limits of judging a generator from reconstructions alone. **Homework, evidence memo 5, and capstone proposal** with a question, baseline, method, evaluation design, and compute estimate.
+
+### Week 6 — Generalization and adapting a pretrained model
+
+**Readings:** Selected Prince Chapter 20 and the random-data notebook; Raschka Chapter 6. Raschka Appendix E on LoRA is an extension.
+
+**Investigation:** Compare fitting true and shuffled labels under the same architecture and training protocol, using supplied longer-run results when needed. Adapt a compatible pretrained GPT model with a supplied checkpoint and data pipeline. Compare a frozen backbone plus classifier with an adaptation method and a TF–IDF/logistic-regression baseline. Advanced groups may implement LoRA.
+
+**Evidence:** Separate successful fitting from useful generalization. For adaptation, compare predictive metrics, trainable parameters, runtime, and representative errors; choose configurations using validation data. **Homework, evidence memo 6, and capstone baseline and experiment plan.**
+
+### Week 7 — Bias, fairness, explainability, and project audit
+
+**Readings:** Selected Prince Chapter 21, including bias mitigation and explainability. Optional: fast.ai FE.
+
+**Investigation:** Compare threshold policies and group error rates in a supplied notebook. Work through an explanation example, then audit the capstone's data provenance, evaluation splits, subgroup coverage, failure modes, and explanation limitations. Revise the project scope and methods.
+
+**Evidence:** Document a fairness or explanation finding, its trade-offs, and its implications for the capstone. **Evidence memo 7 and final capstone scope.**
+
+### Week 8 — Capstone studio: reproducibility and experimental design
+
+**Readings:** Project-specific readings; optional D2L [Memory and Precision](https://d2l.ai/chapter_computational-performance/memory-precision.html) or [Optimizing a Transformer](https://d2l.ai/chapter_computational-performance/fast-transformer.html) if relevant to a project bottleneck.
+
+**Investigation:** Reproduce the baseline end to end and check data loaders, leakage, metrics, compute cost, checkpoints, and run instructions. Peer-review the hypothesis, intervention, controls, data split, tuning budget, and uncertainty estimate. Begin the main comparison and narrow the scope if necessary.
+
+**Evidence:** A reproducible baseline and experiment log, an agreed comparison plan, and a locked final-evaluation protocol. Any optional performance optimization needs measured speed or memory results and a predictive-behavior check. **No full weekly memo.**
+
+### Week 9 — Capstone robustness and research workshop
+
+**Readings:** Project-specific readings.
+
+**Investigation:** Run a meaningful stress test, such as a held-out site, time period, or group; limited training data; label noise; perturbations; or calibration. Present a brief progress update with one main figure, receive peer feedback on interpretation and missing controls, and complete one targeted follow-up experiment.
+
+**Evidence:** A robustness result, draft results figure, and revised conclusion that identifies the population or conditions to which it applies. Progress feedback takes the place of a full weekly memo.
+
+### Week 10 — Capstone presentations and synthesis
+
+**Readings:** Revisit sources relevant to the final project and course themes.
+
+**Investigation:** Present the research question, dataset, baseline, implementation, main comparison, uncertainty, and limitations. Discuss what experimental lessons transfer across residual networks, transformers, graph neural networks, variational autoencoders, and model adaptation.
+
+**Evidence:** **Final presentation, report, runnable code, environment and run instructions, results, and a concise data and model limitations statement.**
+-->
+:::

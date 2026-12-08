@@ -1,0 +1,16 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "DSCI 633: Machine Learning I",
+    "section": "",
+    "text": "This course develops practical deep learning skills alongside the foundations needed to interpret results. We will implement and investigate models, design controlled comparisons, and defend empirical conclusions with evidence. The course moves from optimization and model performance through transformer and other neural network/deep learning models, then turns to topics including generalization, pretrained-model adaptation, fairness, and explainability. A final project gives students time to apply these ideas to a real-world dataset."
+  },
+  {
+    "objectID": "index.html#final-project",
+    "href": "index.html#final-project",
+    "title": "DSCI 633: Machine Learning I",
+    "section": "Final project",
+    "text": "Final project\nThe project is an empirical study using a real dataset. Students will pose a focused question, establish a baseline, implement and evaluate a meaningful comparison, and test where a conclusion holds (and where it doesn’t). Your study should make its data split, model-selection procedure, compute or tuning budget, and uncertainty clear. Teams will also examine data provenance, relevant subgroup or failure patterns, and limitations. The final submission includes a presentation, report, runnable code, environment and run instructions, results, and a concise data and model limitations statement."
+  }
+]
