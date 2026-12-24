@@ -116,12 +116,21 @@ ul.task-list li input[type="checkbox"] {
    
   <ul>
   <li><a href="#course-overview" id="toc-course-overview" class="nav-link active" data-scroll-target="#course-overview">Course Overview</a></li>
+  <li><a href="#course-details" id="toc-course-details" class="nav-link" data-scroll-target="#course-details">Course details</a></li>
   <li><a href="#learning-goals" id="toc-learning-goals" class="nav-link" data-scroll-target="#learning-goals">Learning goals</a></li>
   <li><a href="#how-the-course-works" id="toc-how-the-course-works" class="nav-link" data-scroll-target="#how-the-course-works">How the course works</a>
   <ul class="collapse">
+  <li><a href="#preparation-and-software" id="toc-preparation-and-software" class="nav-link" data-scroll-target="#preparation-and-software">Preparation and software</a></li>
+  <li><a href="#work-and-feedback" id="toc-work-and-feedback" class="nav-link" data-scroll-target="#work-and-feedback">Work and feedback</a></li>
+  <li><a href="#use-of-generative-ai" id="toc-use-of-generative-ai" class="nav-link" data-scroll-target="#use-of-generative-ai">Use of generative AI</a></li>
   <li><a href="#final-project" id="toc-final-project" class="nav-link" data-scroll-target="#final-project">Final project</a></li>
   </ul></li>
   <li><a href="#week-by-week-plan" id="toc-week-by-week-plan" class="nav-link" data-scroll-target="#week-by-week-plan">Week-by-week plan</a></li>
+  <li><a href="#attendance-and-engagement" id="toc-attendance-and-engagement" class="nav-link" data-scroll-target="#attendance-and-engagement">Attendance and engagement</a>
+  <ul class="collapse">
+  <li><a href="#learning-together" id="toc-learning-together" class="nav-link" data-scroll-target="#learning-together">Learning together</a></li>
+  </ul></li>
+  <li><a href="#university-policies-and-accommodations" id="toc-university-policies-and-accommodations" class="nav-link" data-scroll-target="#university-policies-and-accommodations">University policies and accommodations</a></li>
   </ul>
 </nav>
     </div>
@@ -151,6 +160,25 @@ ul.task-list li input[type="checkbox"] {
 <h1>Course Overview</h1>
 <p>This course develops practical deep learning skills alongside the foundations needed to interpret results. We will implement and investigate models, design controlled comparisons, and defend empirical conclusions with evidence. The course moves from optimization and model performance through transformer and other neural network/deep learning models, then turns to topics including generalization, pretrained-model adaptation, fairness, and explainability. A final project gives students time to apply these ideas to a real-world dataset.</p>
 </section>
+<section id="course-details" class="level1">
+<h1>Course details</h1>
+<table class="caption-top table">
+<tbody>
+<tr class="odd">
+<td><strong>Instructor</strong></td>
+<td><a href="https://chang.eco">Charlotte H. Chang</a> (<a href="mailto:chchang@uoregon.edu">chchang@uoregon.edu</a>)</td>
+</tr>
+<tr class="even">
+<td><strong>Course communication</strong></td>
+<td>Syllabus and weekly plan located here; <a href="https://canvas.uoregon.edu/">Canvas</a> for announcements and <a href="https://gradescope.com">Gradescope</a> for assignments (linked in Canvas)</td>
+</tr>
+<tr class="odd">
+<td><strong>Meeting and student hours</strong></td>
+<td>T/R 2-3:20pm, Student hours: W 2-3:30pm or by appointment</td>
+</tr>
+</tbody>
+</table>
+</section>
 <section id="learning-goals" class="level1">
 <h1>Learning goals</h1>
 <p>By the end of the course, successful students should be able to:</p>
@@ -164,8 +192,20 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="how-the-course-works" class="level1">
 <h1>How the course works</h1>
-<p>Class time combines short explanations with guided coding exercises and investigations. Starter code and, where needed, results from longer runs will help us focus on implementation choices and experimental reasoning. Weekly homework in <strong>Weeks 1–6</strong> focuses on practical skills and conceptual knowledge. Some of these homeworks will take the form of short <strong>evidence memos</strong> that ask students to make a supported claim, show the relevant results, and acknowledge uncertainty or inconclusive outcomes. Weeks 7–10 are primarily “studio time” for the class project, research workshop, and presentations.</p>
-<p>Readings are selected sections rather than entire books unless stated otherwise. <strong>No book purchase is necessary</strong>. Our main references are <a href="https://github.com/udlbook/udlbook/releases/download/v5.0.3/UnderstandingDeepLearning_02_09_26_C.pdf"><em>Understanding Deep Learning</em> (Prince)</a> and <a href="https://d2l.ai/"><em>Dive into Deep Learning</em> (D2L)</a>.</p>
+<p>Class time combines short explanations with guided coding exercises and investigations. Starter code and, where needed, results from longer runs will help us focus on implementation choices and experimental reasoning. Weekly homework in <strong>Weeks 1–6</strong> focuses on practical skills and conceptual knowledge. Some of these homeworks will take the form of short <strong>evidence memos</strong> that ask students to make a supported claim, show the relevant results, and acknowledge uncertainty or inconclusive outcomes. <strong>Weeks 7–10</strong> are primarily “studio time” for the class project, research workshop, and presentations.</p>
+<p>Readings are selected sections rather than entire books unless stated otherwise. <strong>No book purchase is necessary</strong>. Our main reference is <a href="https://github.com/udlbook/udlbook/releases/download/v5.0.3/UnderstandingDeepLearning_02_09_26_C.pdf"><em>Understanding Deep Learning</em> (Prince)</a>, which will sometimes be complemented by other texts such as <a href="https://web.stanford.edu/~jurafsky/slp3/">Speech and Language Processing (Jurafsky and Martin)</a> or <a href="https://media.githubusercontent.com/media/xleoken/ai-books/refs/heads/main/Hands-On_Large_Language_Models.pdf">Hands-On Large Language Models (Alammar and Grootendorst)</a>.</p>
+<section id="preparation-and-software" class="level2">
+<h2 class="anchored" data-anchor-id="preparation-and-software">Preparation and software</h2>
+<p>The coding work uses Python notebooks and deep learning libraries. You should be comfortable reading and debugging Python and working with basic statistics and linear algebra. This course assumes foundational exposure to a prior undergrad intro ML or deep learning course.</p>
+</section>
+<section id="work-and-feedback" class="level2">
+<h2 class="anchored" data-anchor-id="work-and-feedback">Work and feedback</h2>
+<p>Weekly homework develops implementation and conceptual skills. The final project brings these habits together in a reproducible study. Assignment prompts will state the expected format, collaboration rules, criteria, and deadlines. Thresholds for letter grades will be chosen to reflect a graduate-level course: A: good, demonstrates competance in all topics and mastery of many (80%+); B: acceptible, demonstrates competance in all topics (65%+); C: unsatisfactory (50%+).</p>
+</section>
+<section id="use-of-generative-ai" class="level2">
+<h2 class="anchored" data-anchor-id="use-of-generative-ai">Use of generative AI</h2>
+<p>Assignment instructions will specify when and how generative AI tools may be used. When their use is permitted, disclose substantial assistance and check any generated code, references, and claims. You should be able to explain the work you submit. Do not upload private or restricted project data to an external tool without authorization.</p>
+</section>
 <section id="final-project" class="level2">
 <h2 class="anchored" data-anchor-id="final-project">Final project</h2>
 <p>The project is an empirical study using a real dataset. Students will pose a focused question, establish a baseline, implement and evaluate a meaningful comparison, and test where a conclusion holds (and where it doesn’t). Your study should make its data split, model-selection procedure, compute or tuning budget, and uncertainty clear. Teams will also examine data provenance, relevant subgroup or failure patterns, and limitations. The final submission includes a presentation, report, runnable code, environment and run instructions, results, and a concise data and model limitations statement.</p>
@@ -185,56 +225,68 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td><strong>Week 1: Optimization and performance</strong></td>
-<td>D2L <a href="https://d2l.ai/chapter_optimization/adam.html">9.5 Adam and AdamW</a>, <a href="https://d2l.ai/chapter_optimization/lr-scheduler.html">9.7 Schedules</a>; Prince Ch. 6, 8</td>
-<td>Compare optimizers and investigate double descent.</td>
+<td>Prince Ch. 6, 8 (esp §8.1, §8.2.1, §8.3-8.6)</td>
+<td>Compare optimizers and investigate double descent</td>
 </tr>
 <tr class="even">
-<td><strong>Week 2: Residual networks and training recipes</strong></td>
-<td>D2L <a href="https://d2l.ai/chapter_convolutional-modern/resnet.html">7.4 Residual Networks</a>, <a href="https://d2l.ai/chapter_convolutional-modern/training-recipes.html">7.6 Training Recipes</a>; Prince Ch. 11</td>
-<td>Build a residual block and test one training ingredient.</td>
+<td><strong>Week 2: Residual networks</strong></td>
+<td>Prince Ch. 11 (optional: <a href="https://fastai.github.io/fastbook2e/convolutions.html">Fastbook 2e</a> for CNN refresher)</td>
+<td>Build a residual network and explore BatchNorm</td>
 </tr>
 <tr class="odd">
-<td><strong>Week 3: Vision and language transformers</strong></td>
-<td>D2L <a href="https://d2l.ai/chapter_transformers/transformer-block.html">11.1 Transformer Block</a>, <a href="https://d2l.ai/chapter_transformers/vision-transformer.html">11.5 Vision Transformer</a>; Prince Ch. 12; Raschka Ch. 3–5</td>
-<td>Build transformer components and a tiny GPT-style decoder.</td>
+<td><strong>Week 3: Recurrent networks and embeddings</strong></td>
+<td>Jurafsky and Martin (Ch. 14: §14.1 through §14.2.2) and Alammar &amp; Grootendorst (Ch. 2)</td>
+<td>Build a recurrent NN and examine embeddings</td>
 </tr>
 <tr class="even">
-<td><strong>Week 4: Graph neural networks</strong></td>
-<td>Prince Ch. 13</td>
-<td>Test graph aggregation and compare a GNN with a simple baseline.</td>
+<td><strong>Week 4: Encoder-decoders and (language) transformers</strong></td>
+<td>Prince Ch. 12</td>
+<td>Build transformer components and a tiny GPT-style decoder</td>
 </tr>
 <tr class="odd">
-<td><strong>Week 5: Variational autoencoders</strong></td>
-<td>Prince Ch. 17, with Ch. 14 background</td>
-<td>Build a VAE and investigate its latent representation.</td>
+<td><strong>Week 5: Multi-modal LLMs (VLMs)</strong></td>
+<td>Alammar &amp; Grootendorst (Ch. 9)</td>
+<td>Examine image and text embeddings and retrieval outcomes</td>
 </tr>
 <tr class="even">
 <td><strong>Week 6: Generalization and model adaptation</strong></td>
 <td>Prince Ch. 20; Raschka Ch. 6</td>
-<td>Test generalization and adapt a pretrained GPT model.</td>
+<td>Test generalization and adapt a pretrained GPT model</td>
 </tr>
 <tr class="odd">
 <td><strong>Week 7: Fairness and explainability</strong></td>
 <td>Prince Ch. 21</td>
-<td>Compare group outcomes and audit the final project.</td>
+<td>Compare group outcomes via auditing a dataset</td>
 </tr>
 <tr class="even">
 <td><strong>Week 8: Project design and reproducibility</strong></td>
 <td>Project-specific readings; optional D2L <a href="https://d2l.ai/chapter_computational-performance/memory-precision.html">13.4 Memory and Precision</a>, <a href="https://d2l.ai/chapter_computational-performance/fast-transformer.html">13.8 Optimizing a Transformer</a></td>
-<td>Reproduce a baseline and refine the experiment plan.</td>
+<td>Reproduce a baseline and refine the experiment plan</td>
 </tr>
 <tr class="odd">
 <td><strong>Week 9: Project robustness and research workshop</strong></td>
 <td>Project-specific readings</td>
-<td>Run a stress test and workshop a results figure.</td>
+<td>Run a stress test and workshop a results figure</td>
 </tr>
 <tr class="even">
 <td><strong>Week 10: Project presentations and synthesis</strong></td>
 <td>Project-specific readings</td>
-<td>Present findings and discuss lessons across model families.</td>
+<td>Present findings and discuss lessons across model families</td>
 </tr>
 </tbody>
 </table>
+</section>
+<section id="attendance-and-engagement" class="level1">
+<h1>Attendance and engagement</h1>
+<p>Class meetings include shared coding, discussion, and project feedback. Come prepared to take part; asking questions, listening closely, troubleshooting with classmates, and giving useful feedback all count as engagement. If you are ill, please stay home. If you miss class or need more time on an assignment, let me know as soon as you can. You do not need to share private details to start that conversation: this is a <em>reason-neutral</em> policy: if you don’t tell me why, I won’t ask.</p>
+<section id="learning-together" class="level2">
+<h2 class="anchored" data-anchor-id="learning-together">Learning together</h2>
+<p>Students bring different technical backgrounds and experiences to this course. Explain unfamiliar terms, make room for questions, and critique methods and claims with evidence and respect. Credit collaborators and follow each assignment’s rules for shared work. Please tell me if a course activity or classroom dynamic makes it harder for you to participate; we can work on a solution together.</p>
+</section>
+</section>
+<section id="university-policies-and-accommodations" class="level1">
+<h1>University policies and accommodations</h1>
+<p>Please review the <a href="https://teaching.uoregon.edu/university-course-policies">University Course Policies: A Guide for Students</a>. The <a href="https://aec.uoregon.edu/get-started">Accessible Education Center</a> coordinates disability-related accommodations. The university’s <a href="https://investigations.uoregon.edu/">Office of Equal Opportunity and Access</a> provides information about other accommodation needs and concerns about discrimination or harassment. You are welcome to contact me about barriers in this course without disclosing personal or medical details.</p>
 
 
 </section>

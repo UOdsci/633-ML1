@@ -2,9 +2,17 @@
 title: "DSCI 633: Machine Learning I"
 ---
 
-# Deep Learning I
+# Course Overview
 
 This course develops practical deep learning skills alongside the foundations needed to interpret results. We will implement and investigate models, design controlled comparisons, and defend empirical conclusions with evidence. The course moves from optimization and model performance through transformer and other neural network/deep learning models, then turns to topics including generalization, pretrained-model adaptation, fairness, and explainability. A final project gives students time to apply these ideas to a real-world dataset.
+
+# Course details
+
+| | |
+| --- | --- |
+| **Instructor** | [Charlotte H. Chang](https://chang.eco) ([chchang@uoregon.edu](mailto:chchang@uoregon.edu)) |
+| **Course communication** | Syllabus and weekly plan located here; [Canvas](https://canvas.uoregon.edu/) for announcements and [Gradescope](https://gradescope.com) for assignments (linked in Canvas) |
+| **Meeting and student hours** | T/R 2-3:20pm, Student hours: W 2-3:30pm or by appointment|
 
 # Learning goals
 
@@ -18,9 +26,21 @@ By the end of the course, successful students should be able to:
 
 # How the course works
 
-Class time combines short explanations with guided coding exercises and investigations. Starter code and, where needed, results from longer runs will help us focus on implementation choices and experimental reasoning. Weekly homework in **Weeks 1–6** focuses on practical skills and conceptual knowledge. Some of these homeworks will take the form of short **evidence memos** that ask students to make a supported claim, show the relevant results, and acknowledge uncertainty or inconclusive outcomes. Weeks 7–10 are primarily "studio time" for the class project, research workshop, and presentations.
+Class time combines short explanations with guided coding exercises and investigations. Starter code and, where needed, results from longer runs will help us focus on implementation choices and experimental reasoning. Weekly homework in **Weeks 1–6** focuses on practical skills and conceptual knowledge. Some of these homeworks will take the form of short **evidence memos** that ask students to make a supported claim, show the relevant results, and acknowledge uncertainty or inconclusive outcomes. **Weeks 7–10** are primarily "studio time" for the class project, research workshop, and presentations.
 
-Readings are selected sections rather than entire books unless stated otherwise. **No book purchase is necessary**. Our main references are [*Understanding Deep Learning* (Prince)](https://github.com/udlbook/udlbook/releases/download/v5.0.3/UnderstandingDeepLearning_02_09_26_C.pdf) and [*Dive into Deep Learning* (D2L)](https://d2l.ai/).
+Readings are selected sections rather than entire books unless stated otherwise. **No book purchase is necessary**. Our main reference is [*Understanding Deep Learning* (Prince)](https://github.com/udlbook/udlbook/releases/download/v5.0.3/UnderstandingDeepLearning_02_09_26_C.pdf), which will sometimes be complemented by other texts such as [Speech and Language Processing (Jurafsky and Martin)](https://web.stanford.edu/~jurafsky/slp3/) or [Hands-On Large Language Models (Alammar and Grootendorst)](https://media.githubusercontent.com/media/xleoken/ai-books/refs/heads/main/Hands-On_Large_Language_Models.pdf).
+
+## Preparation and software
+
+The coding work uses Python notebooks and deep learning libraries. You should be comfortable reading and debugging Python and working with basic statistics and linear algebra. This course assumes foundational exposure to a prior undergrad intro ML or deep learning course.
+
+## Work and feedback
+
+Weekly homework develops implementation and conceptual skills. The final project brings these habits together in a reproducible study. Assignment prompts will state the expected format, collaboration rules, criteria, and deadlines. Thresholds for letter grades will be chosen to reflect a graduate-level course: A: good, demonstrates competance in all topics and mastery of many (80%+); B: acceptible, demonstrates competance in all topics (65%+); C: unsatisfactory (50%+).
+
+## Use of generative AI
+
+Assignment instructions will specify when and how generative AI tools may be used. When their use is permitted, disclose substantial assistance and check any generated code, references, and claims. You should be able to explain the work you submit. Do not upload private or restricted project data to an external tool without authorization.
 
 ## Final project
 
@@ -32,20 +52,50 @@ This is a draft schedule. Topics, readings, and milestones may change as the cou
 
 | Topics | Readings | Activity |
 | --- | --- | --- |
-| **Week 1: Optimization and performance** | D2L [9.5 Adam and AdamW](https://d2l.ai/chapter_optimization/adam.html), [9.7 Schedules](https://d2l.ai/chapter_optimization/lr-scheduler.html); Prince Ch. 6, 8 | Compare optimizers and investigate double descent. |
-| **Week 2: Residual networks and training recipes** | D2L [7.4 Residual Networks](https://d2l.ai/chapter_convolutional-modern/resnet.html), [7.6 Training Recipes](https://d2l.ai/chapter_convolutional-modern/training-recipes.html); Prince Ch. 11 | Build a residual block and test one training ingredient. |
-| **Week 3: Vision and language transformers** | D2L [11.1 Transformer Block](https://d2l.ai/chapter_transformers/transformer-block.html), [11.5 Vision Transformer](https://d2l.ai/chapter_transformers/vision-transformer.html); Prince Ch. 12; Raschka Ch. 3–5 | Build transformer components and a tiny GPT-style decoder. |
-| **Week 4: Graph neural networks** | Prince Ch. 13 | Test graph aggregation and compare a GNN with a simple baseline. |
-| **Week 5: Variational autoencoders** | Prince Ch. 17, with Ch. 14 background | Build a VAE and investigate its latent representation. |
-| **Week 6: Generalization and model adaptation** | Prince Ch. 20; Raschka Ch. 6 | Test generalization and adapt a pretrained GPT model. |
-| **Week 7: Fairness and explainability** | Prince Ch. 21 | Compare group outcomes and audit the final project. |
-| **Week 8: Project design and reproducibility** | Project-specific readings; optional D2L [13.4 Memory and Precision](https://d2l.ai/chapter_computational-performance/memory-precision.html), [13.8 Optimizing a Transformer](https://d2l.ai/chapter_computational-performance/fast-transformer.html) | Reproduce a baseline and refine the experiment plan. |
-| **Week 9: Project robustness and research workshop** | Project-specific readings | Run a stress test and workshop a results figure. |
-| **Week 10: Project presentations and synthesis** | Project-specific readings | Present findings and discuss lessons across model families. |
+| **Week 1: Optimization and performance** | Prince Ch. 6, 8 (esp §8.1, §8.2.1, §8.3-8.6) | Compare optimizers and investigate double descent |
+| **Week 2: Residual networks** | Prince Ch. 11 (optional: [Fastbook 2e](https://fastai.github.io/fastbook2e/convolutions.html) for CNN refresher) | Build a residual network and explore BatchNorm |
+| **Week 3: Recurrent networks and embeddings** | Jurafsky and Martin (Ch. 14: §14.1 through §14.2.2) and Alammar & Grootendorst (Ch. 2) | Build a recurrent NN and examine embeddings |
+| **Week 4: Encoder-decoders and (language) transformers** | Prince Ch. 12  | Build transformer components and a tiny GPT-style decoder |
+| **Week 5: Multi-modal LLMs (VLMs)** | Alammar & Grootendorst (Ch. 9) | Examine image and text embeddings and retrieval outcomes |
+| **Week 6: Generalization and model adaptation** | Prince Ch. 20; Raschka Ch. 6 | Test generalization and adapt a pretrained GPT model |
+| **Week 7: Fairness and explainability** | Prince Ch. 21 | Compare group outcomes via auditing a dataset |
+| **Week 8: Project design and reproducibility** | Project-specific readings; optional D2L [13.4 Memory and Precision](https://d2l.ai/chapter_computational-performance/memory-precision.html), [13.8 Optimizing a Transformer](https://d2l.ai/chapter_computational-performance/fast-transformer.html) | Reproduce a baseline and refine the experiment plan |
+| **Week 9: Project robustness and research workshop** | Project-specific readings | Run a stress test and workshop a results figure |
+| **Week 10: Project presentations and synthesis** | Project-specific readings | Present findings and discuss lessons across model families |
+
+# Attendance and engagement
+
+Class meetings include shared coding, discussion, and project feedback. Come prepared to take part; asking questions, listening closely, troubleshooting with classmates, and giving useful feedback all count as engagement. If you are ill, please stay home. If you miss class or need more time on an assignment, let me know as soon as you can. You do not need to share private details to start that conversation: this is a *reason-neutral* policy: if you don’t tell me why, I won’t ask.
+
+## Learning together
+
+Students bring different technical backgrounds and experiences to this course. Explain unfamiliar terms, make room for questions, and critique methods and claims with evidence and respect. Credit collaborators and follow each assignment's rules for shared work. Please tell me if a course activity or classroom dynamic makes it harder for you to participate; we can work on a solution together.
+
+# University policies and accommodations
+
+Please review the [University Course Policies: A Guide for Students](https://teaching.uoregon.edu/university-course-policies). The [Accessible Education Center](https://aec.uoregon.edu/get-started) coordinates disability-related accommodations. The university's [Office of Equal Opportunity and Access](https://investigations.uoregon.edu/) provides information about other accommodation needs and concerns about discrimination or harassment. You are welcome to contact me about barriers in this course without disclosing personal or medical details.
 
 ::: {.content-hidden when-format="html"}
 <!--
+RENDERING THIS SITE:
+conda activate quarto
+quarto render index.qmd --output-dir .
+
 ### Week 1 — Optimization and performance
+
+* Monday:
+  + Class intro and syllabus: 30 minutes (2-2:30)
+  + Break: 5 minutes
+  + First few slides: 10 minutes (-2:45)
+  + NB 1 and class discussion: 20 mins (-3:15)
+
+* Weds:
+  + NB2 and slides and report-back: 25 mins (2:25)
+  + NB3 and slides and report-back: 20 mins (2:45)
+  + quick break - 5 mins (2:50)
+  + Ch 8 slides + NB: 25 mins (3:15)
+  + HW1 explanation: 5 mins (3:20)
+
 
 **Readings:** D2L [Adam and AdamW](https://d2l.ai/chapter_optimization/adam.html) and selected [learning-rate schedules](https://d2l.ai/chapter_optimization/lr-scheduler.html); Prince Chapter 6 as background and selected Chapter 8; Prince notebooks 8.1 (MNIST-1D performance) and 8.3 (double descent).
 
